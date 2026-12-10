@@ -1,0 +1,6 @@
+{
+  "name": "APPFORGE X",
+  "description": "Universal mobile-first multi-platform development studio for creating, editing, designing, validating, and packaging Android, Web, and visual app projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
